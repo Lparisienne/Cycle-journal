@@ -1,14 +1,16 @@
 {
   "name": "Cycle Journal",
   "short_name": "Cycle",
-  "description": "Private cycle tracker — data stays on your device",
-  "start_url": "/",
+  "description": "Private cycle tracker",
+  "start_url": "/Cycle-journal/",
+  "scope": "/Cycle-journal/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#F0C8BC",
   "theme_color": "#F0C8BC",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
   ]
 }
